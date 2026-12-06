@@ -1,19 +1,19 @@
-command = /usr/bin/zsh
-
+command = /usr/bin/fish
+fullscreen = true
+#background-blur = true
+#background-opacity = 0.7
 font-family = JetBrainsMono Nerd Font
 font-size = 12
-theme = TokyoNight
-background-opacity = 0.5
 window-width = 130
-window-height = 30
+window-height = 31
 window-padding-x = 0
 window-padding-y = 0
 window-padding-balance = false
 confirm-close-surface = false
 
+theme = TokyoNight Moon
 cursor-style = block
 cursor-style-blink = false
-background-blur = true
 
 shell-integration = zsh
 shell-integration-features = no-cursor,sudo,title,ssh-env,ssh-terminfo
